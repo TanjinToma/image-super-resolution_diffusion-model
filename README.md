@@ -17,7 +17,7 @@ Key benefits of the implementation:
 ```
 image-super-resolution_diffusion-model/
 │
-├── image-super-resolution_diffusion-model.ipynb   # Main notebook (training, evaluation, visualization)
+├── image-super-resolution_diffusion-model_main.ipynb   # Main notebook (training, evaluation, visualization)
 ├── dataloader.py                                  # Dataset class for HR/LR image pairs (AID dataset)
 ├── train_SR.py                                    # SR3-style training loop using U-Net backbone and DDPM noise scheduler
 ├── inference_SR.py                                # Inference and visualization utilities
