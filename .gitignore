@@ -1,0 +1,44 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Colab/Notebook temporary files
+*.log
+*.out
+*.bak
+*.tmp
+*.swp
+.DS_Store
+
+# Environment and dependency files
+.env
+.venv/
+venv/
+env/
+*.env
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+runs/
+checkpoints/
+outputs/
+results_*/
+
+
+# Hugging Face cache
+~/.cache/
+huggingface/
+transformers_cache/
+
+
+# System files (macOS, Colab, etc.)
+Thumbs.db
+.DS_Store
+
